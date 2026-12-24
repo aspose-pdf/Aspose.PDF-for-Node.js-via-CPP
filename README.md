@@ -17,7 +17,7 @@ Add PDF processing, manipulation, and conversion features to your Node.js applic
 - **Concatenate**, **split**, or **reorganize** PDF files; delete specific or blank pages; reverse the page order and reorder pages.
 - **Redact text** - permanently redact and black out sensitive text.
 - **Linearize** PDF documents for web optimization and **optimize** internal structure and resources.
-- **Crop** PDF-pages
+- **Crop** PDF-pages.
 - **Convert** PDF documents to:
   - **Office formats:** DOC, DOCX, XLS, XLSX, PPTX, DOCX with Enhanced Recognition Mode
   - **Web formats:** SVG, SVG (ZIP), XPS, EPUB
@@ -70,7 +70,7 @@ Add PDF processing, manipulation, and conversion features to your Node.js applic
 - **Rebuild Xref** cross-reference table and trailer structures.
 - **Generate PDF** from TXT or image files.
 - **Optimize** document resources and structure.
-- **Product info**: retrieve library info, version, and capabilities.
+- **Product information**: retrieve library info, version, and capabilities.
 
 ## Platform Independence
 

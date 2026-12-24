@@ -1,5 +1,5 @@
 /*
- * Aspose.PDF for Node.js via C++ 26.11 release
+ * Aspose.PDF for Node.js via C++ 26.12 release
  */
 
 
